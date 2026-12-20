@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Set up repository hooks",
+      "type": "shell",
+      "command": "bash .githooks/setup.sh",
+      "problemMatcher": []
+    }
+  ]
+}
