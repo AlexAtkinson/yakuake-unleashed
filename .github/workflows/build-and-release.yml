@@ -3,7 +3,7 @@ name: Release / Build and Publish
 on:
   push:
     branches:
-      - master
+      - main
   pull_request:
 
 permissions:

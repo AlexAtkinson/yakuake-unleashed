@@ -35,7 +35,7 @@ Priority: optional
 Depends: $dependencies, konsole-kpart
 Conflicts: yakuake
 Replaces: yakuake
-Homepage: https://github.com/AlexAtkinson/yakuake
+Homepage: https://github.com/AlexAtkinson/yakuake-unleashed
 Description: Drop-down terminal emulator based on KDE Konsole
  A fork of Yakuake, a terminal emulator for KDE Plasma.
 EOF
